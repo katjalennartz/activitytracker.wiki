@@ -22,4 +22,12 @@ Hier die Struktur des Arrays, mit dem dem Blacklist arbeitet, bzw. welche Daten 
            $blacklistarray[$uid][$tid]['reason'] = "tooldscenes";
            $blacklistarray[$uid][$tid]['lastpostdate'] = $lastpost_datetime;
            $blacklistarray[$uid][$tid]['postdata'] = $post;
-           $blacklistarray[$uid][$tid]['tid'] = $post['tid'];
+           $blacklistarray[$uid][$tid]['tid'] = $post['tid'];  
+
+
+**User ist angenommen, alle Szenen im Ingame und archiv zu alt - Blacklist pro Charakter**.   
+
+           $blacklistarray[$uid][$tid]['reason'] = "tooldscenes";
+           $blacklistarray[$uid][$tid]['lastpostdate'] = $lastpost_datetime;
+           $blacklistarray[$uid][$tid]['postdata'] = $post;
+           $blacklistarray[$uid][$tid]['tid'] = $post['tid'];  
