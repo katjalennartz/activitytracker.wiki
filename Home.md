@@ -10,7 +10,7 @@ Dieses Plugin ist ein umfassendes Aktivitätsplugin.
 **Kompatibel mit**
 * Risuenas Szenentracker
 * Sparksflys Inplaytracker 2.0
-* Sprarksflys Inplaytracker 3.0
+* Sparksflys Inplaytracker 3.0
 * Ales' Tracker
 * Laras Szenenmanager
 
