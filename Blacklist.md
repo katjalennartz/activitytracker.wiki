@@ -1,3 +1,5 @@
+## Einstellungen
+kommt
 ## Auflistung Blacklist Array
 Hier die Struktur des Arrays, mit dem dem Blacklist arbeitet, bzw. welche Daten in die DB gespeichert werden
 
